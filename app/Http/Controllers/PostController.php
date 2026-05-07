@@ -8,7 +8,13 @@ class PostController extends Controller
 {
     public function index()
     {
-        return view('index');
+        $title = "Post Page";
+        $posts = [
+            ['title' => 'Post 1', 'content' => 'Content of Post 1'],
+            ['title' => 'Post 2', 'content' => 'Content of Post 2'],
+            ['title' => 'Post 3', 'content' => 'Content of Post 3'],
+        ];
+        return view('index', compact('title', 'posts'));
     }
 
     public function detail()
